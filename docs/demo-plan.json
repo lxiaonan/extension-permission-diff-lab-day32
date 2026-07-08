@@ -1,0 +1,14 @@
+{
+  "url": "http://127.0.0.1:4177/extension-permission-diff-lab-day32/",
+  "viewport": { "width": 1440, "height": 920 },
+  "initialWaitMs": 700,
+  "steps": [
+    { "click": { "selector": "[data-lang='en']" }, "waitMs": 700 },
+    { "click": { "selector": "[data-decision='rollback']" }, "waitMs": 700 },
+    {
+      "fill": { "selector": "[data-input='note']", "value": "Block update until vendor explains broad host scope and new scripting permission." },
+      "waitMs": 700
+    },
+    { "click": { "selector": "[data-action='save']" }, "waitMs": 900 }
+  ]
+}
